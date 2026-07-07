@@ -17,7 +17,7 @@ This starts a server on http://localhost:4000 with REST, WebSocket, and streamin
 ### 2. Start the dev server (terminal 2)
 
 ```bash
-cd annotation-console
+cd client
 npm install
 npm run dev
 ```
@@ -27,6 +27,7 @@ The app runs on http://localhost:3000. API requests are proxied to the mock serv
 ### 3. Run tests
 
 ```bash
+cd client
 npm test
 ```
 
