@@ -1,0 +1,9 @@
+# misc
+.DS_Store
+*.log
+.env.local
+.env.*.local
+
+node_modules
+.next
+yarn.lock
